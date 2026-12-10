@@ -1,0 +1,1 @@
+/** @type {import('tailwindcss').Config} */ export default {content:["./index.html","./src/**/*.{ts,tsx}"],theme:{extend:{fontFamily:{sans:["Poppins","sans-serif"]},colors:{purple:{brand:"#7651D6",deep:"#51349B",pale:"#EDE7FF"}}}},plugins:[]};
